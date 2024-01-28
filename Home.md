@@ -1,1 +1,1 @@
-Lees hier de wiki 😄 
+Lees [hier](https://github.com/sannevanseeventer/FDND-ComponentLibrary/wiki) de wiki 😄 
